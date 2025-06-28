@@ -5,8 +5,10 @@
 #include <unistd.h>
 #include <string.h>
 #include <assert.h>
+#include <syslog.h>
 #include <errno.h>
 #include <stdbool.h>
+#include "birchutils.h"
 
 typedef unsigned char int8;
 typedef unsigned short int int16;
